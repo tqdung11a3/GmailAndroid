@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:padding="8dp">
+
+    <!-- Avatar hình tròn có chữ cái đầu -->
+    <TextView
+            android:id="@+id/tvAvatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_centerVertical="true"
+            android:gravity="center"
+            android:text="E"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:background="@drawable/bg_circle_blue" />
+
+    <!-- Tên người gửi -->
+    <TextView
+            android:id="@+id/tvSender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/tvAvatar"
+            android:layout_toStartOf="@id/tvTime"
+            android:layout_marginStart="12dp"
+            android:text="Edurila.com"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#212121" />
+
+    <!-- Thời gian (12:34 PM) -->
+    <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="12:34 PM"
+            android:textSize="12sp"
+            android:textColor="#757575" />
+
+    <!-- Dòng subject -->
+    <TextView
+            android:id="@+id/tvSubject"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvSender"
+            android:layout_toEndOf="@id/tvAvatar"
+            android:layout_toStartOf="@id/imgStar"
+            android:layout_marginStart="12dp"
+            android:text="Subject here"
+            android:textColor="#424242"
+            android:textSize="14sp" />
+
+    <!-- Dòng nội dung tóm tắt -->
+    <TextView
+            android:id="@+id/tvSnippet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvSubject"
+            android:layout_toEndOf="@id/tvAvatar"
+            android:layout_toStartOf="@id/imgStar"
+            android:layout_marginStart="12dp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:text="Some preview content of the email..."
+            android:textColor="#757575"
+            android:textSize="13sp" />
+
+    <!-- Icon sao bên phải -->
+    <ImageView
+            android:id="@+id/imgStar"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:padding="2dp"
+            android:src="@android:drawable/btn_star"
+            android:tint="#FFC107" />
+
+</RelativeLayout>
